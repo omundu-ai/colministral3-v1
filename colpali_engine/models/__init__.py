@@ -1,0 +1,2 @@
+from .ministral.colministral3.modeling_ministral3 import ColMinistral
+from .ministral.colministral3.processing_ministral3 import ColMinistral3Processor

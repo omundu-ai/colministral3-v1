@@ -1,0 +1,9 @@
+{
+ "VDR-de": "VDR", "VDR-en": "VDR", "VDR-es": "VDR", "VDR-fr": "VDR", "VDR-it": "VDR",
+ "DocVQA": "colpali", "InfoVQA": "colpali", "TatDQA": "colpali", "ArxivQA": "colpali", "WebPDF": "colpali",
+ "MLPapers": "VisRAG", "Textbooks": "VisRAG", "Manuals": "VisRAG", "PlotQA": "VisRAG", "ChartQA": "VisRAG",
+ "MPDocVQA": "docs-multipage", "DUDE": "docs-multipage",
+ "Nato": "racineai", "Geotechnie": "racineai", "Nuclear": "racineai", "Renewable": "racineai", "Hydrogen": "racineai",
+ "FinTab": "finance", "FinHNQue": "finance", "TabFQuAD-train": "finance",
+ "CMarkea": "french", "VDSID-fr": "french", "Marsouuu": "french"
+}

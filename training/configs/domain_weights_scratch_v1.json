@@ -1,0 +1,9 @@
+{
+ "VDR-en": 0.75, "VDR-fr": 0.7, "VDR-de": 0.7, "VDR-es": 0.7, "VDR-it": 0.7,
+ "DocVQA": 0.95, "InfoVQA": 1.45, "TatDQA": 1.65, "ArxivQA": 1.3, "WebPDF": 0.8,
+ "MLPapers": 1.2, "Textbooks": 1.2, "Manuals": 0.85, "PlotQA": 1.25, "ChartQA": 4.0,
+ "MPDocVQA": 1.55, "DUDE": 2.2,
+ "Nato": 1.25, "Geotechnie": 1.3, "Nuclear": 1.5, "Renewable": 1.4, "Hydrogen": 1.75,
+ "FinTab": 1.0, "FinHNQue": 0.9, "TabFQuAD-train": 4.0,
+ "CMarkea": 0.95, "VDSID-fr": 4.0, "Marsouuu": 4.0
+}

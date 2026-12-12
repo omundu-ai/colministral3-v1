@@ -1,0 +1,1 @@
+from .contrastive_trainer_ministral import ContrastiveTrainerMinistral
